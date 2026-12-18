@@ -1,9 +1,9 @@
 {
-  "report_date": "2026-12-14",
-  "open_interest": 364820,
-  "mm_long": 132002,
-  "mm_short": 24373,
-  "mm_net": 107629,
-  "fetched_at": "2026-12-17T01:30:14.024835Z",
+  "report_date": "2026-12-16",
+  "open_interest": 365321,
+  "mm_long": 131231,
+  "mm_short": 24321,
+  "mm_net": 106910,
+  "fetched_at": "2026-12-18T23:48:20.133936Z",
   "source": "CFTC direct disaggregated futures"
 }
